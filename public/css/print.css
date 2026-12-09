@@ -1,0 +1,39 @@
+@page {
+    margin: 16mm;
+}
+
+body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+}
+
+.tb-header,
+.tb-footer,
+.tb-btn,
+form,
+.skip-link {
+    display: none !important;
+}
+
+.tb-container {
+    max-width: none;
+    padding: 0;
+}
+
+.tb-card {
+    box-shadow: none;
+    break-inside: avoid;
+}
+
+a {
+    color: #000 !important;
+    text-decoration: underline;
+}
+@media print {
+    a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        overflow-wrap: anywhere;
+        font-size: 9pt;
+    }
+}
