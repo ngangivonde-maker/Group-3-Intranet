@@ -1,6 +1,6 @@
 # TeamBoard — Internal Announcement System (CENP6310)
 
-**TeamBoard** is a Laravel-based intranet employee directory, internal notice board, and secure document-sharing portal built for **CENP6310: Intranet Systems Development** (Group 4), backed by **Supabase (PostgreSQL & Storage)**.
+**TeamBoard** is a Laravel-based intranet employee directory, internal notice board, and secure document-sharing portal built for **CENP6310: Intranet Systems Development** (Group 3), backed by **Supabase (PostgreSQL & Storage)**.
 
 ---
 
@@ -105,16 +105,16 @@ The Vercel PHP community runtime is archived; this project uses the currently do
 
 ---
 
-## Group 4 Contributor Guide (5-Member Division)
+## Group 3 Contributor Guide (5-Member Division)
 
-To avoid merge conflicts, **Member 1** maintains `main` and core files, while **Members 2–5** each work on their own branch and isolated files before opening a Pull Request to `main`:
+To avoid merge conflicts, **Ngang Ivo** maintains `main` and core files, while **Sandrine Bih, Shulika Dieudonne, Eboney Princeley, Ngum Constance** each work on their own branch and isolated files before opening a Pull Request to `main`:
 
 | Member | Branch | Scope & Course Outline Focus | Files Owned |
 | :--- | :--- | :--- | :--- |
-| **Member 1 (Lead)** | `main` | Core Laravel + Supabase architecture, Auth, RBAC Middleware, Directory/Notices/Documents CRUD, REST APIs, Security, Logging, Backups, Core Tests (Weeks 1, 2, 4, 5, 6, 7, 8, 9, 10) | Core `app/`, `config/`, `routes/`, `resources/views/`, `tests/Feature/` |
-| **Member 2** | `feature/member2-seeders` | Extended Factories & Seeders for demo staff/notices + Unit tests (Weeks 5, 9) | `database/seeders/DemoTeamSeeder.php`, `database/factories/*`, `tests/Unit/DirectoryDataTest.php` |
-| **Member 3** | `feature/member3-ux-wcag` | WCAG accessibility stylesheet + Intranet Guide Blade page (Week 3) | `public/css/accessibility.css`, `resources/views/pages/guide.blade.php`, `routes/pages.php` |
-| **Member 4** | `feature/member4-pwa` | Progressive Web App manifest, Service Worker & print stylesheet (Weeks 3, 11) | `public/manifest.json`, `public/sw.js`, `public/css/print.css` |
-| **Member 5** | `feature/member5-health-pentest` | `/health` monitoring controller + Feature test + OWASP pentest & presentation notes (Weeks 8, 10, 12) | `app/Http/Controllers/HealthController.php`, `routes/monitoring.php`, `tests/Feature/HealthCheckTest.php`, `docs/pentest-report.md` |
+| **Ngang Ivo (Lead)** | `main` | Core Laravel + Supabase architecture, Auth, RBAC Middleware, Directory/Notices/Documents CRUD, REST APIs, Security, Logging, Backups, Core Tests (Weeks 1, 2, 4, 5, 6, 7, 8, 9, 10) | Core `app/`, `config/`, `routes/`, `resources/views/`, `tests/Feature/` |
+| **Sandrine Bih** | `feature/Sandrine-seeders` | Extended Factories & Seeders for demo staff/notices + Unit tests (Weeks 5, 9) | `database/seeders/DemoTeamSeeder.php`, `database/factories/*`, `tests/Unit/DirectoryDataTest.php` |
+| **Shulika Dieudonne** | `feature/Shulika-ux-wcag` | WCAG accessibility stylesheet + Intranet Guide Blade page (Week 3) | `public/css/accessibility.css`, `resources/views/pages/guide.blade.php`, `routes/pages.php` |
+| **Eboney Princeley** | `feature/Eboney-pwa` | Progressive Web App manifest, Service Worker & print stylesheet (Weeks 3, 11) | `public/manifest.json`, `public/sw.js`, `public/css/print.css` |
+| **Ngum Constance** | `feature/Constance-health-pentest` | `/health` monitoring controller + Feature test + OWASP pentest & presentation notes (Weeks 8, 10, 12) | `app/Http/Controllers/HealthController.php`, `routes/monitoring.php`, `tests/Feature/HealthCheckTest.php`, `docs/pentest-report.md` |
 
 > `routes/web.php` and `resources/views/layouts/app.blade.php` already detect `routes/pages.php`, `routes/monitoring.php`, `public/css/accessibility.css`, `public/css/print.css`, `public/manifest.json`, and `public/sw.js` automatically when present.
